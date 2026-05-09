@@ -1,0 +1,35 @@
+[20-Sep-2025 18:38:55 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\signup.php on line 66
+[20-Sep-2025 18:38:55 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\signup.php:66
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\signup.php on line 66
+[17-Apr-2026 02:21:48 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:21:48 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on null in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php:216
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:21:51 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:21:51 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on null in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php:216
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:21:52 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:21:52 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on null in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php:216
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:22:18 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:22:18 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on null in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php:216
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:22:20 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:22:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on null in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php:216
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:22:20 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
+[17-Apr-2026 02:22:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on null in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php:216
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\School Material Request and Inventory Mangement System\php\UserRequest.php on line 216
